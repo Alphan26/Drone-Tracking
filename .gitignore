@@ -1,0 +1,7 @@
+*.mp4
+*.pt
+videos/
+datasets/
+images/
+jetsondronetrackingenv/
+sahi_output/

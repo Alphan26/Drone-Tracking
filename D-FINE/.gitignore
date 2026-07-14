@@ -1,0 +1,26 @@
+output/
+weight/
+*.pyc
+wandb/
+*.pth
+*.onnx
+
+# --- Senin Eklediğin Özel Klasörler ve Sanal Ortam ---
+jetsondronetrackingenv/
+datasets/
+images/
+videos/
+sahi_output/
+
+# --- Diğer Büyük Dosyalar ve Model Ağırlıkları ---
+*.pt
+*.engine
+*.mp4
+
+# --- Geçici / Test Görselleri ve Çıktılar ---
+dfine_prediction.png
+visible.json
+
+# --- Kişisel Notlar ---
+jetson-nano-wifi-ip.odt
+jetson-nano-wifi-ip.txt

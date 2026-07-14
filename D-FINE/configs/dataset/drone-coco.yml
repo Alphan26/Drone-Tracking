@@ -1,0 +1,39 @@
+task: detection
+
+evaluator:
+  type: CocoEvaluator
+  iou_types: ['bbox', ]
+
+num_classes: 1
+
+train_dataloader:
+  type: DataLoader
+  dataset:
+    type: CocoDetection
+    img_folder: "C:/Users/Alphan Elmas/Desktop/MyFiles/MyProjects/My-Company/Drone-Tracking/datasets/mini_coco/train/images"
+    ann_file: "C:/Users/Alphan Elmas/Desktop/MyFiles/MyProjects/My-Company/Drone-Tracking/datasets/mini_coco/train/annotations.json"
+    return_masks: False
+    transforms:
+      type: Compose
+      ops: ~
+  shuffle: True
+  num_workers: 4
+  drop_last: True
+  collate_fn:
+    type: BatchImageCollateFunction
+
+val_dataloader:
+  type: DataLoader
+  dataset:
+    type: CocoDetection
+    img_folder: "C:/Users/Alphan Elmas/Desktop/MyFiles/MyProjects/My-Company/Drone-Tracking/datasets/mini_coco/val/images"
+    ann_file: "C:/Users/Alphan Elmas/Desktop/MyFiles/MyProjects/My-Company/Drone-Tracking/datasets/mini_coco/val/annotations.json"
+    return_masks: False
+    transforms:
+      type: Compose
+      ops: ~
+  shuffle: False
+  num_workers: 4
+  drop_last: False
+  collate_fn:
+    type: BatchImageCollateFunction
